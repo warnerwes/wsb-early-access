@@ -1,0 +1,19 @@
+Work Sample Buddy 5.0.51 | pyinstaller-bootloader 6.22.3
+The release wheel for Windows x64 matches the qualification inventory by SHA-256. Both console and windowed bootloader members and COPYING.txt were compared byte for byte with the retained PyInstaller source distribution, which includes the bootloader sources and waf build configuration. The application and bridge use the upstream bootloaders with their archives appended. Signing changes the final executables. The listed member hashes apply before app assembly and signing.
+Platform: Windows x64
+Application and bridge paths:
+Work Sample Buddy.exe
+wsb_bridge.exe
+Source and wheel member SHA-256 checks:
+{
+  "wheel": {
+    "filename": "pyinstaller-6.22.3-py3-none-win_amd64.whl",
+    "sha256": "500bd58c7bf7e584a8435adccbd763a0b918d5c12b08d74ff50fd79b2915458b",
+    "url": "https://files.pythonhosted.org/packages/24/83/c5422204772a27aef643280fdc887b7ef55679989096b21dceb1b9625fc4/pyinstaller-6.22.3-py3-none-win_amd64.whl"
+  },
+  "PyInstaller/bootloader/Windows-64bit-intel/run.exe": "581ea23eb35cee8f9df8835c892e91416df95ca629b1a6050289aea19390e08d",
+  "PyInstaller/bootloader/Windows-64bit-intel/runw.exe": "2291f269c3a3804fde1079462239e09a8b32fffbeeaa8f628a531faf5be77d41"
+}
+COPYING.txt SHA-256 0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64
+Retained source files
+archives/pyinstaller-bootloader/pyinstaller-6.22.3.tar.gz 4437180 SHA-256 05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz
