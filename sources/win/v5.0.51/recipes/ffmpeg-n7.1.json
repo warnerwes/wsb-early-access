@@ -1,0 +1,54 @@
+{
+  "source_revision": "FFmpeg n7.1 SHA-256 40973d44970dbc83ef302b0609f2e74982be2d85916dd2ee7472d30678a7abe6, opencv_3rdparty bd9418020a5c342be979c56d6e6434261959d3af, OpenCV 6b640b424c516d27217700392a7ed6a362e040a5",
+  "toolchain": "OpenCV ffmpeg/build_via_docker.sh, Ubuntu MinGW-w64 cross toolchain for x86_64-w64-mingw32",
+  "configuration": {
+    "ffmpeg_configure": "--enable-cross-compile --arch=x86_64 --target-os=mingw32 --cross-prefix=x86_64-w64-mingw32- --pkg-config=pkg-config --enable-static --enable-w32threads --enable-libopenh264 --enable-libvpx --disable-filters --disable-bsfs --disable-programs --disable-debug --disable-cuda --disable-cuvid --disable-nvenc --enable-libaom --prefix=/build/ffmpeg_x86_64/install",
+    "opencv_3rdparty_commit": "bd9418020a5c342be979c56d6e6434261959d3af",
+    "opencv_submodule_commit": "6b640b424c516d27217700392a7ed6a362e040a5",
+    "libvpx": "v1.16.0",
+    "libaom": "v3.14.1",
+    "openh264_headers": "v2.5.0",
+    "wheel": "opencv_python_headless-4.14.0.94-cp37-abi3-win_amd64.whl",
+    "wheel_sha256": "cbed65415b8f6a9541c705afe3e64795840524d0ff3bc58f507826284a1dc64b",
+    "plugin_sha256": "131d7657a173f659de69e1e331916e4a9c0d8cf7bde7201a6988af6056b94853"
+  },
+  "build_commands": [
+    "Extract the opencv_3rdparty archive and populate opencv/ with the retained OpenCV submodule snapshot.",
+    "In the FFmpeg build workspace use ffmpeg/download_src.sh for the pinned companion sources and extract ffmpeg-7.1.tar.xz into build/ffmpeg in place of its n7.1 checkout.",
+    "Run ffmpeg/build_via_docker.sh. The upstream make_mingw.sh and build_videoio_plugin.sh configure and link the Windows plugin."
+  ],
+  "correspondence": "The Windows qualification DLL matches the 4.14.0.94 headless wheel and the opencv_3rdparty ffmpeg/opencv_videoio_ffmpeg_64.dll byte for byte. The retained vendor scripts select FFmpeg n7.1 and the codec versions shown here. The DLL contains the x86_64 configure options recorded here, with GPL, nonfree and version3 switches absent. The vendor tree points to the retained OpenCV revision. OpenH264 uses a dynamic wrapper with headers only.",
+  "archive_sha256": [
+    "40973d44970dbc83ef302b0609f2e74982be2d85916dd2ee7472d30678a7abe6",
+    "9bd1689dce76b109034dcc4765a406e84e8799a2fd857b000c0a4d9744b70617",
+    "6119bf47fa73995e4966038f06e4b3bfced0511488fb8cdda2636f6773e37417",
+    "fccccf06c860df762b4c86a35b77b5348e3957eca0bc624ef325be50b90a45c8"
+  ],
+  "patch_sha256": [],
+  "retained_files": [
+    {
+      "path": "archives/ffmpeg-n7.1/ffmpeg-7.1.tar.xz",
+      "size": 11011364,
+      "sha256": "40973d44970dbc83ef302b0609f2e74982be2d85916dd2ee7472d30678a7abe6",
+      "url": "https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz"
+    },
+    {
+      "path": "archives/ffmpeg-n7.1/ffmpeg-7.1.tar.xz.asc",
+      "size": 520,
+      "sha256": "9bd1689dce76b109034dcc4765a406e84e8799a2fd857b000c0a4d9744b70617",
+      "url": "https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz.asc"
+    },
+    {
+      "path": "archives/ffmpeg-n7.1/opencv_3rdparty-bd9418020a5c342be979c56d6e6434261959d3af.tar.gz",
+      "size": 25515839,
+      "sha256": "6119bf47fa73995e4966038f06e4b3bfced0511488fb8cdda2636f6773e37417",
+      "url": "https://codeload.github.com/opencv/opencv_3rdparty/tar.gz/bd9418020a5c342be979c56d6e6434261959d3af"
+    },
+    {
+      "path": "archives/ffmpeg-n7.1/opencv-6b640b424c516d27217700392a7ed6a362e040a5.tar.gz",
+      "size": 96301070,
+      "sha256": "fccccf06c860df762b4c86a35b77b5348e3957eca0bc624ef325be50b90a45c8",
+      "url": "https://codeload.github.com/opencv/opencv/tar.gz/6b640b424c516d27217700392a7ed6a362e040a5"
+    }
+  ]
+}
