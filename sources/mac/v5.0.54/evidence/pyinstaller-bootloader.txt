@@ -1,0 +1,21 @@
+Work Sample Buddy 5.0.51 | pyinstaller-bootloader 6.22.3
+The release wheel for macOS universal2 matches the qualification inventory by SHA-256. Both console and windowed bootloader members and COPYING.txt were compared byte for byte with the retained PyInstaller source distribution, which includes the bootloader sources and waf build configuration. The application and bridge use the upstream bootloaders with their archives appended. Signing changes the final executables. The listed member hashes apply before app assembly and signing.
+Platform: macOS universal2
+Application and bridge paths:
+Contents/MacOS/Work Sample Buddy-bin
+Contents/Resources/wsb_bridge/wsb_bridge
+Source and wheel member SHA-256 checks:
+{
+  "wheel": {
+    "filename": "pyinstaller-6.22.3-py3-none-macosx_10_13_universal2.whl",
+    "sha256": "052f4a1cd4f81092ccb7a18fe8ebc9ecf832a5917317e39fb3775af4e959b253",
+    "url": "https://files.pythonhosted.org/packages/ec/af/898f70947e27f8e65d55183c780e77112e023c0b4a6fba6255d4d563a27d/pyinstaller-6.22.3-py3-none-macosx_10_13_universal2.whl"
+  },
+  "PyInstaller/bootloader/Darwin-64bit/runw": "4fcf5b768a1a8e85681a8c9bc1cfbbab08e25a161debcb49ad52e9cb9677953e",
+  "runw ARM64 __text": "30abbf89e68da1f6cf232b81f2b3ffbba4a4e1bf1b1952835bde27191a4f655b",
+  "PyInstaller/bootloader/Darwin-64bit/run": "c784e07a2534df07c09b6ded6f42b66436e510b9a04456c7c8888e6c1875f37e",
+  "run ARM64 __text": "dc5a78f88d99fd557a01379375d91c34f90f7a5da010821753f0f8eab0fcf507"
+}
+COPYING.txt SHA-256 0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64
+Retained source files
+archives/pyinstaller-bootloader/pyinstaller-6.22.3.tar.gz 4437180 SHA-256 05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz
