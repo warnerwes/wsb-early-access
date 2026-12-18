@@ -1,0 +1,41 @@
+Work Sample Buddy 5.0.51 | ffmpeg-n7.1 n7.1
+The Windows qualification DLL matches the 4.14.0.94 headless wheel and the opencv_3rdparty ffmpeg/opencv_videoio_ffmpeg_64.dll byte for byte. The retained vendor scripts select FFmpeg n7.1 and the codec versions shown here. The DLL contains the x86_64 configure options recorded here, with GPL, nonfree and version3 switches absent. The vendor tree points to the retained OpenCV revision. OpenH264 uses a dynamic wrapper with headers only.
+Qualification row:
+{
+  "path": "_internal/cv2/opencv_videoio_ffmpeg4140_64.dll",
+  "license": "todo",
+  "component": null,
+  "size": 30518784,
+  "sha256": "131d7657a173f659de69e1e331916e4a9c0d8cf7bde7201a6988af6056b94853"
+}
+Wheel, plugin and configuration:
+{
+  "ffmpeg_configure": "--enable-cross-compile --arch=x86_64 --target-os=mingw32 --cross-prefix=x86_64-w64-mingw32- --pkg-config=pkg-config --enable-static --enable-w32threads --enable-libopenh264 --enable-libvpx --disable-filters --disable-bsfs --disable-programs --disable-debug --disable-cuda --disable-cuvid --disable-nvenc --enable-libaom --prefix=/build/ffmpeg_x86_64/install",
+  "opencv_3rdparty_commit": "bd9418020a5c342be979c56d6e6434261959d3af",
+  "opencv_submodule_commit": "6b640b424c516d27217700392a7ed6a362e040a5",
+  "libvpx": "v1.16.0",
+  "libaom": "v3.14.1",
+  "openh264_headers": "v2.5.0",
+  "wheel": "opencv_python_headless-4.14.0.94-cp37-abi3-win_amd64.whl",
+  "wheel_sha256": "cbed65415b8f6a9541c705afe3e64795840524d0ff3bc58f507826284a1dc64b",
+  "plugin_sha256": "131d7657a173f659de69e1e331916e4a9c0d8cf7bde7201a6988af6056b94853"
+}
+OpenCV gitlink verified from https://api.github.com/repos/opencv/opencv_3rdparty/git/trees/bd9418020a5c342be979c56d6e6434261959d3af
+#define CV_VERSION_MAJOR    4
+#define CV_VERSION_MINOR    14
+#define CV_VERSION_REVISION 0
+#define CV_VERSION_STATUS   "-pre"
+ffmpeg/download_src.sh SHA-256 f1edcbbb1ac3e621a5854f2c5fa13c2124988df8e9442ecae0f7af164a822b01
+ffmpeg/make_mingw.sh SHA-256 ec344c47ba8d6bc72f7147b171b9b347b4e8352224cc0852eac6ef4a6d8de6d8
+ffmpeg/build_videoio_plugin.sh SHA-256 d9d6a15cfdb90eebc3136bad76eea3eb5d26cec97bd7b04c4063ac26f8cfde02
+ffmpeg/build_via_docker.sh SHA-256 0ad8cfc8bd3b8e28120eee19654a4d0a784033869ef50f56fafd6c2ad64331c3
+update ffmpeg git://source.ffmpeg.org/ffmpeg.git n7.1
+update openh264 https://github.com/cisco/openh264.git v2.5.0
+update libvpx https://chromium.googlesource.com/webm/libvpx.git v1.16.0
+update aom https://aomedia.googlesource.com/aom v3.14.1
+
+Retained source files
+archives/ffmpeg-n7.1/ffmpeg-7.1.tar.xz 11011364 SHA-256 40973d44970dbc83ef302b0609f2e74982be2d85916dd2ee7472d30678a7abe6 https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz
+archives/ffmpeg-n7.1/ffmpeg-7.1.tar.xz.asc 520 SHA-256 9bd1689dce76b109034dcc4765a406e84e8799a2fd857b000c0a4d9744b70617 https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz.asc
+archives/ffmpeg-n7.1/opencv_3rdparty-bd9418020a5c342be979c56d6e6434261959d3af.tar.gz 25515839 SHA-256 6119bf47fa73995e4966038f06e4b3bfced0511488fb8cdda2636f6773e37417 https://codeload.github.com/opencv/opencv_3rdparty/tar.gz/bd9418020a5c342be979c56d6e6434261959d3af
+archives/ffmpeg-n7.1/opencv-6b640b424c516d27217700392a7ed6a362e040a5.tar.gz 96301070 SHA-256 fccccf06c860df762b4c86a35b77b5348e3957eca0bc624ef325be50b90a45c8 https://codeload.github.com/opencv/opencv/tar.gz/6b640b424c516d27217700392a7ed6a362e040a5
