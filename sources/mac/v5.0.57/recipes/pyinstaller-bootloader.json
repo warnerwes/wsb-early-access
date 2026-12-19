@@ -1,0 +1,33 @@
+{
+  "source_revision": "PyInstaller 6.22.3 source distribution SHA-256 05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d",
+  "toolchain": "PyInstaller upstream prebuilt bootloaders, waf, Apple clang, universal2",
+  "configuration": {
+    "wheel": {
+      "filename": "pyinstaller-6.22.3-py3-none-macosx_10_13_universal2.whl",
+      "sha256": "052f4a1cd4f81092ccb7a18fe8ebc9ecf832a5917317e39fb3775af4e959b253",
+      "url": "https://files.pythonhosted.org/packages/ec/af/898f70947e27f8e65d55183c780e77112e023c0b4a6fba6255d4d563a27d/pyinstaller-6.22.3-py3-none-macosx_10_13_universal2.whl"
+    },
+    "PyInstaller/bootloader/Darwin-64bit/runw": "4fcf5b768a1a8e85681a8c9bc1cfbbab08e25a161debcb49ad52e9cb9677953e",
+    "runw ARM64 __text": "30abbf89e68da1f6cf232b81f2b3ffbba4a4e1bf1b1952835bde27191a4f655b",
+    "PyInstaller/bootloader/Darwin-64bit/run": "c784e07a2534df07c09b6ded6f42b66436e510b9a04456c7c8888e6c1875f37e",
+    "run ARM64 __text": "dc5a78f88d99fd557a01379375d91c34f90f7a5da010821753f0f8eab0fcf507"
+  },
+  "build_commands": [
+    "tar xzf pyinstaller-6.22.3.tar.gz",
+    "cd pyinstaller-6.22.3/bootloader",
+    "python ./waf all"
+  ],
+  "correspondence": "The release wheel for macOS universal2 matches the qualification inventory by SHA-256. Both console and windowed bootloader members and COPYING.txt were compared byte for byte with the retained PyInstaller source distribution, which includes the bootloader sources and waf build configuration. The application and bridge use the upstream bootloaders with their archives appended. Signing changes the final executables. The listed member hashes apply before app assembly and signing.",
+  "archive_sha256": [
+    "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d"
+  ],
+  "patch_sha256": [],
+  "retained_files": [
+    {
+      "path": "archives/pyinstaller-bootloader/pyinstaller-6.22.3.tar.gz",
+      "size": 4437180,
+      "sha256": "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d",
+      "url": "https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz"
+    }
+  ]
+}
